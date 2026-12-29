@@ -1,8 +1,0 @@
-{
-  "name": "glrp-shield-webpanel",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Secure Render webpanel proxy for GLRP Shield FiveM anticheat",
-  "engines": { "node": ">=20" },
-  "scripts": { "start": "node server.js" }
-}
