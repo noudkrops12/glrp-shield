@@ -1,0 +1,9 @@
+# GLRP Shield - voeg deze regels toe aan je FiveM server.cfg
+# Vervang ALLE placeholders door zelf gegenereerde geheime waarden.
+# Gebruik een lang uniek wachtwoord en een willekeurige API-token van minimaal 32 tekens.
+# Zet dit bestand met echte waarden NOOIT op GitHub.
+set glrp_ac_web_user "KIES_EEN_GEBRUIKERSNAAM"
+set glrp_ac_web_password "VERVANG_DOOR_EEN_LANG_UNIEK_WACHTWOORD"
+set glrp_ac_web_token "VERVANG_DOOR_EEN_WILLEKEURIGE_TOKEN_VAN_MINIMAAL_32_TEKENS"
+ensure es_extended
+ensure Glrp-Anticheat
